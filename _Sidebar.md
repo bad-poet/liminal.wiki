@@ -1,1 +1,1 @@
-# Welcome to `liminal`, an app for sharing subliminals!
+Welcome to liminal, an app for sharing subliminals!
